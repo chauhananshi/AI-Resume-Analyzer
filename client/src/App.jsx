@@ -179,7 +179,7 @@ function App() {
       formData.append("job_description", jobDescription);
 
       const response = await fetch(
-        "http://127.0.0.1:8000/analyze-resume",
+        "https://ai-resume-analyzer-85u5.onrender.com/analyze-resume",
         {
           method: "POST",
           body: formData
